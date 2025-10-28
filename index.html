@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fancode BD | Live Cricket & Sports</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="player.css">
+    <style>
+        .back-button {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1000;
+            background: rgba(30, 30, 30, 0.9);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            display: none;
+        }
+        .back-button:hover {
+            background: rgba(33, 150, 243, 0.9);
+        }
+    </style>
+</head>
+<body>
+    <button class="back-button" id="backButton"></button>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Fancode BD</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#" class="active">All Matches</a></li>
+                    <li><a href="#">LIVE Now</a></li>
+                    <li><a href="#">UPCOMING</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="player-section" id="playerSection" style="display: none;">
+            <h2>Live Stream</h2>
+            <div class="video-container">
+                <div id="player"></div>
+            </div>
+        </section>
+
+        <div class="matches-grid" id="matchesContainer">
+            <!-- Matches will be loaded here dynamically -->
+            <div class="loading">Loading matches...</div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Fancode BD. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://content.jwplatform.com/libraries/KB5zFt7A.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
